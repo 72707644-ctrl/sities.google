@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-label="Foto profesional generada con IA para perfil academico">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6C4AB6"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F9F6E"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172033"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="720" fill="url(#bg)"/>
+  <circle cx="360" cy="260" r="130" fill="#f4c7a1"/>
+  <path d="M225 255c14-108 90-162 171-145 75 16 119 77 107 164-46-38-93-58-150-56-48 2-86 15-128 37z" fill="#202938"/>
+  <path d="M170 650c28-150 112-228 190-228s162 78 190 228H170z" fill="url(#jacket)"/>
+  <path d="M292 440h136l-68 118-68-118z" fill="#ffffff"/>
+  <path d="M300 318c35 34 87 34 122 0" fill="none" stroke="#7a3f2a" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="312" cy="260" r="11" fill="#172033"/>
+  <circle cx="408" cy="260" r="11" fill="#172033"/>
+  <text x="360" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Perfil profesional</text>
+</svg>

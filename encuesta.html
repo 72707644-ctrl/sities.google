@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta | Investigacion de campo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navegacion principal">
+      <a class="brand" href="index.html"><span class="brand-mark">AD</span><span>Grupo Academico Digital</span></a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="investigacion.html">Investigacion</a></li>
+        <li><a class="active" href="encuesta.html">Encuesta</a></li>
+        <li><a href="colaborativo.html">Trabajo colaborativo</a></li>
+        <li><a href="conclusiones.html">Conclusiones</a></li>
+        <li><a href="autoria.html">Autoria</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-title reveal">
+      <p class="eyebrow">Investigacion de campo</p>
+      <h1>Encuesta sobre uso del celular, redes sociales y rendimiento academico</h1>
+      <p>Espacio preparado para insertar Google Forms y analizar resultados con graficos dinamicos en JavaScript.</p>
+    </section>
+
+    <section class="content-band">
+      <div class="grid two">
+        <article class="card reveal">
+          <h2>Formulario Google Forms</h2>
+          <div class="form-placeholder">
+            <p>Pegar aqui el iframe del formulario.</p>
+            <code>&lt;iframe src="URL_DEL_FORMULARIO"&gt;&lt;/iframe&gt;</code>
+          </div>
+        </article>
+        <article class="card reveal">
+          <h2>10 preguntas propuestas</h2>
+          <ol class="question-list">
+            <li>¿Cuantas horas usa diariamente el celular?</li>
+            <li>¿Que red social utiliza mas?</li>
+            <li>¿Revisa notificaciones mientras estudia?</li>
+            <li>¿Ha reducido su tiempo de estudio por redes sociales?</li>
+            <li>¿Siente dificultad para dejar de usar redes?</li>
+            <li>¿Las redes afectan su concentracion?</li>
+            <li>¿Ha notado cambios emocionales por redes?</li>
+            <li>¿Usa metodos para controlar su tiempo?</li>
+            <li>¿Considera que afecta sus notas?</li>
+            <li>¿Que solucion propone?</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-band muted">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Resultados simulados editables</p>
+        <h2>Graficos de resultados</h2>
+      </div>
+      <div class="chart-grid">
+        <article class="card reveal">
+          <h3>Grafico circular: red social mas usada</h3>
+          <canvas id="pieChart" width="420" height="300" aria-label="Grafico circular de redes sociales mas usadas"></canvas>
+        </article>
+        <article class="card reveal">
+          <h3>Grafico de barras: horas de uso diario</h3>
+          <canvas id="barChart" width="420" height="300" aria-label="Grafico de barras de horas de uso del celular"></canvas>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-band">
+      <div class="grid two">
+        <article class="card reveal">
+          <h2>Analisis tecnico</h2>
+          <p>Los resultados simulados muestran que las redes de video breve y contenido visual concentran una parte importante del uso estudiantil. Esta tendencia se relaciona con contenidos rapidos, recompensas frecuentes y consulta repetida durante el dia.</p>
+          <p>Cuando el tiempo de uso aumenta, tambien crece la probabilidad de interrupciones academicas. La relacion no prueba una causa unica, pero permite observar una tendencia entre mayor uso del celular, menor continuidad de estudio y mas cansancio emocional.</p>
+        </article>
+        <article class="card reveal">
+          <h2>Mapa interactivo Google Maps - Universidad Continental Cusco</h2>
+          <div class="video-frame">
+            <iframe src="https://www.google.com/maps?q=Universidad%20Continental%20Cusco%20Peru&output=embed" title="Mapa de ubicacion de la Universidad Continental en Cusco"></iframe>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2026 Grupo Academico Digital. Proyecto educativo sobre tecnologia, aprendizaje y bienestar.</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
